@@ -9,6 +9,7 @@ Security rules (nothing gets past these, no matter what is typed in the sheet):
   * Size and row caps; on any failure the last good jobs.tsv is kept (exit 1).
 
 Usage (GitHub Actions passes FEED_URL):  python3 sync_feed.py
+       Check the committed jobs.tsv (published from Ambassador Desk):  python3 sync_feed.py --check
 """
 import csv, io, os, re, sys, datetime, urllib.request
 from pathlib import Path
@@ -106,9 +107,36 @@ def main():
         for j in jobs: w.writerow([j[c] for c in TSV_COLS])
     print(f"Feed OK: {len(jobs)} jobs published, {len(dropped)} rows skipped")
 
+TSV_TO_SHEET = {col: h for h, (col, _) in COLUMNS.items()}
+
+def check():
+    """Validate jobs.tsv as committed by Ambassador Desk. Any bad row stops the build, so the live site is untouched."""
+    raw = OUT.read_bytes()
+    if len(raw) > MAX_BYTES: fail("jobs.tsv is too large")
+    rows = list(csv.reader(io.StringIO(raw.decode("utf-8")), delimiter="\t"))
+    if not rows or rows[0] != TSV_COLS: fail(f"jobs.tsv header must be {TSV_COLS}")
+    if len(rows) - 1 > MAX_ROWS: fail("too many rows")
+    seen, problems = set(), []
+    for n, r in enumerate(rows[1:], start=2):
+        if len(r) != len(TSV_COLS): problems.append(f"line {n}: wrong number of columns"); continue
+        row = dict(zip(TSV_COLS, (v.strip() for v in r)))
+        if any(SENSITIVE.search(v) for v in row.values()): problems.append(f"line {n}: looks like contact info or a link"); continue
+        for col, val in row.items():
+            h = TSV_TO_SHEET[col]
+            ok = COLUMNS[h][1](val)
+            if ok is None or (h in REQUIRED and not ok) or (h not in ("Openings", "Posted") and ok != val):
+                problems.append(f"line {n}: bad {h} {val!r}"); break
+        if row["id"] in seen: problems.append(f"line {n}: duplicate Job ID {row['id']}")
+        seen.add(row["id"])
+    if problems:
+        for p in problems[:50]: print(p)
+        fail(f"{len(problems)} bad line(s) in jobs.tsv")
+    if not seen: fail("jobs.tsv has no jobs")
+    print(f"jobs.tsv OK: {len(seen)} jobs")
+
 if __name__ == "__main__":
     try:
-        main()
+        check() if "--check" in sys.argv else main()
     except SystemExit:
         raise
     except Exception as ex:  # network or parse error: never break the live site
