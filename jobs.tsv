@@ -6,7 +6,7 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5T53	Embroidery Machine Operator	Enterprise	AL	36330	$17.00/hr	Temp-to-Hire		1	Enterprise	2026-11-24
 5SYP	Fabric Cutter	Enterprise	AL	36330	$15.00/hr	Temp-to-Hire		1	Enterprise	2026-11-24
 5T67	Forklift Operator	Enterprise	AL	36330	$13.00/hr	Temp-to-Hire	1st shift	1	Enterprise	2026-11-24
-5JWJ	Sewing Machine Operator	Enterprise	AL	36330	$13.00/hr	Temp-to-Hire	1st shift	1	Enterprise	2026-12-08
+5R91	Maintenance Technician	Enterprise	AL	36330	$18.20/hr	Temp-to-Hire	2nd shift	1	Enterprise	2026-12-09
 5RS5	3rd shift Maintenance Journeyman	Leeds	AL	35094	$38.95/hr	Temp-to-Hire	3rd shift	6	Birmingham	2026-11-24
 5T2N	CNC Programmer Operator 2nd	Leeds	AL	35094	$31.48/hr	Temp-to-Hire	2nd shift	1	Birmingham	2026-11-24
 5T2P	CNC Programmer Operator 3rd	Leeds	AL	35094	$31.48/hr	Temp-to-Hire	3rd shift	1	Birmingham	2026-11-24
@@ -19,15 +19,19 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5QZH	Powder Coater/Painter	Pinckard	AL	36371	$15.00/hr	Temp-to-Hire		1	Enterprise	2026-12-01
 5SDV	Shipping Associate	Pinckard	AL	36371	$14.00/hr	Temp-to-Hire	1st shift	1	Enterprise	2026-11-24
 5S1V	Welder - 3rd Shift	Pinckard	AL	36371	$19.00/hr	Temp-to-Hire	3rd shift	1	Enterprise	2026-11-24
+5T91	HVAC Technician	Tuscaloosa	AL	35405	$23.00/hr	Temp-to-Hire		1	Tuscaloosa	2026-12-09
 5T0K	Make Ready Tech	Tuscaloosa	AL	35405	$18.00/hr	Temp-to-Hire		1	Tuscaloosa	2026-12-02
 5T1G	Make Ready Tech	Tuscaloosa	AL	35405	$18.00/hr	Temp-to-Hire		1	Tuscaloosa	2026-12-02
+4M9Y	Sanitor	Tuscaloosa	AL	35401	$23.11/hr	Temp-to-Hire		1	Tuscaloosa	2026-12-09
 4M9X	Shipping Helper	Tuscaloosa	AL	35401	$19.65/hr	Temp-to-Hire	1st shift	1	Tuscaloosa	2026-11-24
 5T8M	Production Operator	Arkadelphia	AR	71923	$21.47/hr	Temp-to-Hire		4	Pooler	2026-12-07
+51WX	Production Helper - Bread	Batesville	AR	72501	$18.00/hr	Temp-to-Hire		1	Batesville	2026-12-09
 55GW	Retail Sales Clerk	Batesville	AR	72501	$14.45/hr	Temp-to-Hire		1	Batesville	2026-12-08
+5T8Y	Production Operator	Gum Springs	AR	71923	$21.47/hr	Temp-to-Hire		1	Pooler	2026-12-09
 5T6Y	Sales Representative	Harrison	AR	72601	$20.30/hr	Temp-to-Hire		1	Batesville	2026-12-01
-5MK5	Sales Representative	Jonesboro	AR	72404	$20.30/hr	Temp-to-Hire		1	Batesville	2026-11-24
 5T7H	Cook	Rogers	AR	72758	$15.00/hr	Temp-to-Hire		1	Pooler	2026-12-02
-5K3K	Production Helper - Flex Crew	Texarkana	AR	71854	$17.47/hr	Temp-to-Hire		1	Batesville	2026-12-07
+5CLS	Checker/Loader	Texarkana	AR	71854	$19.75/hr	Temp-to-Hire		1	Batesville	2026-12-09
+5K3K	Production Helper - Flex Crew	Texarkana	AR	71854	$17.47/hr	Temp-to-Hire		2	Batesville	2026-12-07
 5T4D	Customer Service Representative	East Hartford	CT	06118	$20.00/hr	Temp-to-Hire		1	Birmingham	2026-11-24
 5SZQ	Storeroom Attendant	East Hartford	CT	06118	$18.50/hr	Temp-to-Hire		1	Birmingham	2026-11-24
 5T3C	Storeroom Attendant	East Hartford	CT	06118	$21.00/hr	Temp-to-Hire		1	Birmingham	2026-11-24
@@ -50,14 +54,12 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5T7W	Buyer I	Plant City	FL	33566	$22.00/hr	Temp-to-Hire		1	Bainbridge	2026-12-07
 5T8R	Labeler I	Plant City	FL	33566	$15.00/hr	Temp-to-Hire		3	Bainbridge	2026-12-08
 5T4K	Sanitation Associate 1	Pompano Beach	FL	33069	$16.00/hr	Temp-to-Hire		2	Douglas	2026-11-24
-5T78	Selector I	Pompano Beach	FL	33069	$19.00/hr	Temp-to-Hire		10	Tuscaloosa	2026-12-02
 5RT0	Forklift Operator	Alma	GA	31510	$15.00/hr	Temp-to-Hire		1	Douglas	2026-12-08
 5RLR	Housekeeper	Alma	GA	31510	$13.50/hr	Temp-to-Hire		1	Douglas	2026-12-07
 5QR2	Machine Operator	Alma	GA	31510	$17.00/hr	Temp-to-Hire		2	Douglas	2026-11-24
 5RLF	Machine Operator	Alma	GA	31510	$15.00/hr	Temp-to-Hire		1	Douglas	2026-11-24
 5RMK	Packer	Alma	GA	31510	$13.50/hr	Temp-to-Hire		1	Douglas	2026-12-07
 5RJZ	Palletizer	Alma	GA	31510	$13.50/hr	Temp-to-Hire		1	Douglas	2026-12-07
-5T5X	Mail Processor/ Data Entry	Americus	GA	31709	$21.00/hr	Temp-to-Hire		1	Cordele	2026-11-24
 5T2H	Maintenance Tech	Cordele	GA	31015		Temp-to-Hire		1	Cordele	2026-11-24
 5SQP	Machine Operator I	Cumming	GA	30040	$25.00/hr	Temp-to-Hire		1	Douglasville	2026-11-24
 5T5W	Administrative Assistant/Accounting	Dawson	GA	39842	$15.00/hr	Temp-to-Hire		1	Cordele	2026-11-24
@@ -78,7 +80,7 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5QHL	Route Sales Representative	Pooler	GA	31322	$20.87/hr	Temp-to-Hire		1	Pooler	2026-11-24
 4XBX	Retail Sales Clerk	Statesboro	GA	30458	$14.02/hr	Temp-to-Hire		1	Pooler	2026-12-01
 5SZY	Forklift Operator	Suwanee	GA	30024	$19.00/hr	Temp-to-Hire		1	Suwanee	2026-11-24
-5KK2	Packer/Production	Thomasville	GA	31792	$10.00/hr	Temp-to-Hire	1st shift	44	Thomasville	2026-11-24
+5KK2	Packer/Production	Thomasville	GA	31792	$10.00/hr	Temp-to-Hire	1st shift	34	Thomasville	2026-11-24
 5RGH	Sanitation	Thomasville	GA	31792	$10.00/hr	Temp-to-Hire	1st shift	1	Thomasville	2026-11-24
 5QT8	Assembler	Tifton	GA	31794	$13.50/hr	Temp-to-Hire		2	Tifton	2026-12-07
 5JH1	Warehouse Associate	Tifton	GA	31794	$13.75/hr	Temp-to-Hire		1	Tifton	2026-11-24
@@ -95,17 +97,13 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5T0S	Storeroom Attendant Integrated Supply	East Peoria	IL	61630	$19.15/hr	Temp-to-Hire	2nd shift	2	Douglasville	2026-11-24
 5T57	Storeroom Attendant Integrated Supply	East Peoria	IL	61630	$19.15/hr	Temp-to-Hire	1st shift	1	Douglasville	2026-11-24
 5T7K	Maintenance Technician II	Hampshire	IL	60140	$35.00/hr	Temp-to-Hire		1	Douglasville	2026-12-02
-5T54	Production Associate I	Hampshire	IL	60140	$19.00/hr	Temp-to-Hire		8	Douglasville	2026-11-24
+5T54	Production Associate I	Hampshire	IL	60140	$19.00/hr	Temp-to-Hire		7	Douglasville	2026-11-24
 5T3V	Sanitation Associate I	Hampshire	IL	60140	$20.00/hr	Temp-to-Hire		1	Douglasville	2026-11-24
 5SR0	Warehouse Worker I	Hampshire	IL	60140	$22.00/hr	Temp-to-Hire		10	Douglasville	2026-11-24
 5T7L	Returns Representative	Woodridge	IL	60517	$18.00/hr	Temp-to-Hire		1	Douglasville	2026-12-02
 5S7P	Forklift Operator	Michigan City	IN	46360	$18.90/hr	Temp-to-Hire	3rd shift	1	Clinton	2026-12-08
-5SYN	Equipment Operator	Plainfield	IN	46168	$19.00/hr	Temp-to-Hire		1	Tifton	2026-11-24
-5RPH	Equipment Operator	Plainfield	IN	46168	$20.00/hr	Temp-to-Hire		1	Tifton	2026-12-01
 5RWH	Payroll Clerk	South Bend	IN	46619	$24.00/hr	Temp-to-Hire		1	Tifton	2026-12-08
 5SW0	Industrial Maintenance Supervisor	New Orleans	LA			Direct Hire		1	Bainbridge	2026-11-24
-5KR7	Production Line Worker	New Orleans	LA	70126	$16.45/hr	Temp-to-Hire		3	Bainbridge	2026-11-24
-5KYM	Warehouse Checker/Loader	New Orleans	LA	70126	$16.45/hr	Temp-to-Hire		1	Bainbridge	2026-11-24
 5T6V	EHS Specialist	Baltimore	MD	21224	$42.50/hr	Temp-to-Hire		1	Enterprise	2026-12-01
 5T8K	Logistics Planner	Laurel	MD	20723	$25.18/hr	Temp-to-Hire		1	Enterprise	2026-12-07
 5QHG	Accounting Specialist AP	Iron Mountain	MI	49801	$20.00/hr	Temp-to-Hire		1	Tifton	2026-11-24
@@ -115,7 +113,6 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5SJT	Accounts Receivable Clerk	St. Louis	MO	63110	$23.00/hr	Temp-to-Hire		1	Tuscaloosa	2026-11-24
 5T6C	Talent Acquisition Partner	St. Louis	MO	63146	$46.00/hr	Temp-to-Hire		1	Tuscaloosa	2026-11-24
 5T6W	General Laborer I	Jackson	MS	39209	$15.82/hr	Temp-to-Hire		1	Enterprise	2026-12-02
-564F	Warehouse Shipper	Moselle	MS	39401	$18.33/hr	Temp-to-Hire	2nd shift	1	Batesville	2026-11-24
 5T4V	CNC Machine Operator - 1st shift	Olive Branch	MS	38654	$23.00/hr	Temp-to-Hire	1st shift	10	Enterprise	2026-11-24
 5T06	CNC Machine Operator - 2nd shift	Olive Branch	MS	38654	$24.50/hr	Temp-to-Hire	2nd shift	10	Enterprise	2026-11-24
 5T08	CNC Setup Machinist	Olive Branch	MS	38654	$27.50/hr	Temp-to-Hire	2nd shift	2	Enterprise	2026-11-24
@@ -125,14 +122,12 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5SMC	Route Sales Rep	Pearl	MS	39208	$20.30/hr	Temp-to-Hire		1	Batesville	2026-11-24
 5T1H	Controls Assembler	Archdale	NC	27263	$17.00/hr	Temp-to-Hire		1	Charlotte	2026-11-24
 5T0W	Customer Service Representative	Archdale	NC	27263	$26.00/hr	Temp-to-Hire		1	Charlotte	2026-11-24
+5T8W	Machine Operator 1st	Archdale	NC	27263	$18.00/hr	Temp-to-Hire	1st shift	2	Charlotte	2026-12-09
 5SXM	Unloader	Arden	NC	28704	$17.83/hr	Temp-to-Hire		4	Charlotte	2026-11-24
 5T83	Value Added Operator	Arden	NC	28704	$17.83/hr	Temp-to-Hire		1	Charlotte	2026-12-07
 5T85	Warehouse Associate	Arden	NC	28704	$17.83/hr	Temp-to-Hire		1	Charlotte	2026-12-07
 5NJM	Machine Operator 1st	Burgaw	NC	28425	$19.00/hr	Temp-to-Hire	1st shift	4	Clinton	2026-11-24
-5QKC	Material Handler 2nd Shift	Burgaw	NC	28425	$20.50/hr	Temp-to-Hire	2nd shift	1	Clinton	2026-11-24
 5QJD	Production Technician	Charlotte	NC			Direct Hire		1	Charlotte	2026-11-24
-5NN7	Sanitor	Dudley	NC	28333	$16.50/hr	Temp-to-Hire		1	Clinton	2026-12-08
-5J23	Welder/Fitter	Hendersonville	NC		$28.00/hr	Temp-to-Hire		1	Gaffney	2026-12-07
 5T76	Utility Worker	Holly Springs	NC	27540	$18.17/hr	Temp-to-Hire		1	Charlotte	2026-12-01
 5T5D	Storeroom Attendant	Newton	NC	28658	$23.00/hr	Temp-to-Hire		1	Charlotte	2026-11-24
 5T48	Dispatcher	Roseboro	NC	28382	$19.00/hr	Temp-to-Hire	1st shift	1	Clinton	2026-11-24
@@ -149,7 +144,7 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5SMH	Machine Operator 3rd	Lincoln	NH	03251	$19.19/hr	Temp-to-Hire	3rd shift	4	Birmingham	2026-11-24
 5T5Q	Maintenance Technician - 3rd shift	Lincoln	NH			Direct Hire	3rd shift	1	Ambassador Corporate	2026-11-24
 5SVK	Plating Technician 1st	Lincoln	NH	03251	$21.05/hr	Temp-to-Hire	1st shift	4	Birmingham	2026-11-24
-5SSY	Plating Technician 2nd	Lincoln	NH	03251	$24.55/hr	Temp-to-Hire	2nd shift	2	Birmingham	2026-11-24
+5SSY	Plating Technician 2nd	Lincoln	NH	03251	$24.55/hr	Temp-to-Hire	2nd shift	1	Birmingham	2026-11-24
 5SQY	Plating Technician 3rd	Lincoln	NH	03251	$25.55/hr	Temp-to-Hire	3rd shift	3	Birmingham	2026-11-24
 5SVL	Plating Technician 4th	Lincoln	NH	03251	$23.58/hr	Temp-to-Hire		2	Birmingham	2026-11-24
 5SRH	Fork Truck Operator	Littleton	NH	03561	$20.79/hr	Temp-to-Hire		1	Birmingham	2026-11-24
@@ -173,9 +168,8 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5T7P	Equipment Operator I	Sayreville	NJ	08872	$19.00/hr	Temp-to-Hire		2	Valley	2026-12-07
 5T3S	Accounts Payable Clerk I	Somerset	NJ	08873	$23.93/hr	Temp-to-Hire		2	Valley	2026-11-24
 5T8H	Accounts Receivable Specialist	Somerset	NJ	08873	$30.17/hr	Temp-to-Hire		1	Valley	2026-12-07
-5T0Q	Office Clerk I	Cincinnati	OH	45241	$20.14/hr	Temp-to-Hire		1	Valley	2026-11-24
-5T3L	Store room Supervisor	Cincinnati	OH	45241	$23.00/hr	Temp-to-Hire		1	Valley	2026-11-24
-5T39	Storeroom Attendant	Cincinnati	OH	45241	$21.00/hr	Temp-to-Hire		2	Valley	2026-11-24
+5T8X	Office Clerk I	Cincinnati	OH	45241	$20.14/hr	Temp-to-Hire		1	Valley	2026-12-09
+5T39	Storeroom Attendant	Cincinnati	OH	45241	$21.00/hr	Temp-to-Hire		1	Valley	2026-11-24
 5T6J	Assembly 1st Shift	Hamilton	OH	45015	$19.00/hr	Temp-to-Hire	1st shift	3	Valley	2026-11-24
 5SZD	CNC Machine Operator	Hamilton	OH	45015	$20.00/hr	Temp-to-Hire	1st shift	1	Valley	2026-11-24
 5T5K	CNC Machine Operator	Hamilton	OH	45015	$23.00/hr	Temp-to-Hire		3	Valley	2026-11-24
@@ -184,34 +178,31 @@ id	title	city	state	zip	pay	type	shift	openings	branch	posted
 5T5N	Saw Setup and Operate	Hamilton	OH	45015	$23.00/hr	Temp-to-Hire		1	Valley	2026-11-24
 5SWN	Screw Machine Operator	Hamilton	OH	45015	$24.00/hr	Temp-to-Hire		1	Valley	2026-11-24
 5SZ1	Material Handler	Mentor	OH	44060	$21.00/hr	Temp-to-Hire		2	Valley	2026-11-24
-5S5F	Quality Assurance Specialist	Northwood	OH	43619	$22.00/hr	Temp-to-Hire		1	Valley	2026-12-01
+5T8V	Production Associate I	Northwood	OH	43619	$17.50/hr	Temp-to-Hire		4	Valley	2026-12-09
 5SBJ	Administrative Assistant	Winesburg	OH	44690		Temp-to-Hire		1	Bainbridge	2026-12-02
-5SBL	Sanitor	Winesburg	OH	44690	$18.00/hr	Temp-to-Hire		9	Bainbridge	2026-11-24
-5SRV	Storeroom Attendant Integrated Supply	Middletown	PA	17057	$18.50/hr	Temp-to-Hire		1	Gaffney	2026-11-24
+5SBL	Sanitor	Winesburg	OH	44690	$18.00/hr	Temp-to-Hire		19	Bainbridge	2026-11-24
 5T46	Forklift Operator III	Warrendale	PA	15086	$25.00/hr	Temp-to-Hire		1	Cordele	2026-11-24
-5T6P	Forklift Operator III	Warrendale	PA	15086	$25.00/hr	Temp-to-Hire		2	Cordele	2026-12-01
+5T8Z	Forklift Operator III	Warrendale	PA	15086	$25.00/hr	Temp-to-Hire		1	Cordele	2026-12-09
 5T6N	Fresh Cut Production Associate	Warrendale	PA	15086	$18.00/hr	Temp-to-Hire		4	Cordele	2026-12-01
 5T7R	Selector I	Warrendale	PA	15086	$20.00/hr	Temp-to-Hire		1	Cordele	2026-12-07
 5R3X	Assembly Associate	Clover	SC	29710	$15.00/hr	Temp-to-Hire		2	Gaffney	2026-11-24
 5SYH	Collections Specialist	Greenville	SC	29607	$20.00/hr	Temp-to-Hire		1	Suwanee	2026-11-24
 5T11	Customer Service Representative	Greenville	SC	29607	$26.00/hr	Temp-to-Hire		1	Suwanee	2026-11-24
-5T7V	TA Operations Specialist	Greenville	SC	29601	$22.00/hr	Temp-to-Hire		1	Gaffney	2026-12-07
+5T7V	TA Operations Specialist	Greenville	SC	29601	$22.00/hr	Temp-to-Hire		1	Suwanee	2026-12-07
 5QF9	Route Sales Representative	North Charleston	SC	29418	$20.87/hr	Temp-to-Hire		1	Pooler	2026-11-24
-5S5M	Fabricator	Roebuck	SC	29376	$20.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
 5SV1	Steel Fabricator	Roebuck	SC	29376	$20.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
+5RKJ	Steel Fabricator	Roebuck	SC	29376	$25.00/hr	Temp-to-Hire		1	Spartanburg	2026-12-09
 5T2Y	Steel Painter	Roebuck	SC	29376	$20.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
 5SB6	CNC Mill Machinist	Spartanburg	SC	29301	$19.00/hr	Temp-to-Hire		1	Spartanburg	2026-12-07
 5SVF	Dishwasher	Spartanburg	SC	29301	$15.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
-5SFC	Extrusion Operator	Spartanburg	SC	29301	$18.50/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
 5T2M	Forklift Operator	Spartanburg	SC	29301	$16.00/hr	Temp-to-Hire		1	Spartanburg	2026-12-01
 5ST3	Maintenance Electrical and Instrumentation Tech	Spartanburg	SC	29307	$35.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
 5NM7	Millwork	Spartanburg	SC	29301	$16.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
+5SQB	Production Operator	Spartanburg	SC	29301	$18.00/hr	Temp-to-Hire		1	Spartanburg	2026-12-09
 549Y	Servers	Spartanburg	SC	29301	$15.00/hr	Temp-to-Hire		1	Spartanburg	2026-11-24
-5T6K	Warehouse Associate	Jackson	TN	38301	$16.00/hr	Temp-to-Hire		1	Bainbridge	2026-11-24
 5T8P	Sanitation Associate I	Knoxville	TN	37921	$17.00/hr	Temp-to-Hire	Nights	1	Bainbridge	2026-12-08
 5T2S	Environmental Service Attendant	Morristown	TN	37813	$14.25/hr	Temp-to-Hire		1	Bainbridge	2026-11-24
 5T31	Environmental Services Attendant	Morristown	TN	37813	$14.25/hr	Temp-to-Hire		1	Bainbridge	2026-11-24
-5T8D	Electrical Technician	Dallas	TX	75212	$45.00/hr	Temp-to-Hire		1	Macon	2026-12-07
 5T7Y	Human Resource Specialist II	Houston	TX	77077	$40.28/hr	Temp-to-Hire		1	Macon	2026-12-07
 5T6Q	Project Manager	Houston	TX	77077	$50.00/hr	Temp-to-Hire		1	Macon	2026-12-01
 5T77	Travel & Expense Coordinator II	Houston	TX	77077	$21.43/hr	Temp-to-Hire		2	Cordele	2026-12-02
